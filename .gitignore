@@ -69,3 +69,8 @@ nex_js/.turbo/
 *.idea/
 *.vs/
 *.vscode/
+
+next_js/node_modules/
+laravel/node_modules/
+laravel/vendor/
+
