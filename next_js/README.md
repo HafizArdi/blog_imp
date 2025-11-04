@@ -1,0 +1,1 @@
+# Next.js + DaisyUI Frontend\nRun: npm install && npm run dev\n
